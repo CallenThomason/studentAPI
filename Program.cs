@@ -21,7 +21,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins("https://fetch-get-post.vercel.app/")
         //this allows our content type
         .AllowAnyHeader()
         //this allows our GET, PUT, POST, ETC
